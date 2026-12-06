@@ -2,6 +2,8 @@
 
 This folder contains my Java programming practice, covering fundamental concepts and basic problem-solving exercises.
 
-🎯 The purpose of this section is to build a strong foundation in Java programming and improve my understanding of programming logic.
+🎯 Learning Objective
 
-*This folder is continuously updated as I learn and practice new Java concepts.*
+To strengthen my understanding of Java fundamentals, develop logical thinking, and prepare for advanced programming concepts and Data Structures & Algorithms.
+
+This folder is continuously updated as I learn and practice new Java concepts.
